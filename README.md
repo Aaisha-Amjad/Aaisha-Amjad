@@ -9,7 +9,6 @@
 ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-### `Software Engineer` · `Full-Stack Developer` · `IoT Enthusiast`
 
 *Building systems that think, connect, and scale.*
 
